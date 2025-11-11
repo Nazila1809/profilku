@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Pribadi Saya</title>
+    <style>
+        /* 🌷 Font dan warna lembut */
+        @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap');
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background: linear-gradient(135deg, #ffd1dc, #ffeaf1, #ffe4ec);
+            margin: 0;
+            padding: 0;
+            color: #4a2c34;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            text-align: center;
+            padding: 25px 0;
+            background-color: rgba(255, 182, 193, 0.8);
+            color: white;
+            font-size: 2em;
+            letter-spacing: 1px;
+            font-weight: bold;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+        }
+
+        .main {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 30px;
+            padding: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* 🌸 Kartu kiri untuk foto profil */
+        .side-profile {
+            flex: 1;
+            min-width: 280px;
+            max-width: 350px;
+            background: rgba(255, 255, 255, 0.65);
+            backdrop-filter: blur(8px);
+            padding: 25px;
+            border-radius: 25px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .side-profile img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 4px solid #ffb6c1;
+            object-fit: cover;
+            margin-bottom: 15px;
+            transition: transform 0.3s ease;
+        }
+
+        .side-profile img:hover {
+            transform: scale(1.05) rotate(-2deg);
+        }
+
+        .side-profile h2 {
+            margin: 10px 0;
+            color: #a83e6c;
+        }
+
+        .side-profile p {
+            margin: 5px 0;
+            color: #5a3b46;
+        }
+
+        /* 🌸 Bagian kanan: isi utama */
+        .content {
+            flex: 2;
+            min-width: 400px;
+            max-width: 700px;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        section {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        section h3 {
+            color: #a83e6c;
+            margin-top: 0;
+        }
+
+        /* 🌸 Tabel biodata */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        th, td {
+            border: 1px solid #ffc0cb;
+            padding: 10px 15px;
+        }
+
+        th {
+            background-color: #ffb6c1;
+            color: white;
+            text-align: left;
+        }
+
+        /* 🌸 Daftar hobi */
+        ul, ol {
+            margin-left: 25px;
+        }
+
+        /* 🌸 Formulir */
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: 600;
+            color: #a83e6c;
+        }
+
+        input[type="text"], input[type="email"] {
+            width: 95%;
+            padding: 10px;
+            border: 1px solid #ffb6c1;
+            border-radius: 8px;
+            margin-top: 5px;
+            background: #fff8fb;
+        }
+
+        input[type="submit"] {
+            background-color: #ff9cb3;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            margin-top: 15px;
+            cursor: pointer;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #ff6f9d;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            color: #a83e6c;
+            margin-top: auto;
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(6px);
+            font-size: 0.9em;
+        }
+
+        /* 🌸 Responsif */
+        @media (max-width: 768px) {
+            .main {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>🌸 Profil Pribadi Saya 🌸</header>
+
+    <div class="main">
+        <!-- 🌸 KIRI: Foto dan identitas singkat -->
+        <div class="side-profile" id="profil">
+            <img src="profil.jpeg" alt="Foto Profil Zila Cantik">
+            <h2>Nazila Fadliyah</h2>
+            <p><strong>NIM:</strong> 246270015</p>
+            <p><strong>Hobi:</strong> Makeup, mendengarkan musik, traveling ✨</p>
+        </div>
+
+        <!-- 🌸 KANAN: Konten utama -->
+        <div class="content">
+            <!-- Biodata -->
+            <section id="biodata">
+                <h3>Biodata Diri</h3>
+                <table>
+                    <tr><th>Nama</th><td>Nazila Fadliyah</td></tr>
+                    <tr><th>Tanggal Lahir</th><td>18 September </td></tr>
+                    <tr><th>Alamat</th><td>Jl. Taipa Kana, Petobo Palu Selatan</td></tr>
+                    <tr><th>Email</th><td>nazilafadliyah@gmail.com</td></tr>
+                </table>
+            </section>
+
+            <!-- Daftar Hobi -->
+            <section id="hobi">
+                <h3>Hobi dan Aktivitas Favorit</h3>
+                <h4>Unordered List:</h4>
+                <ul>
+                    <li>Shoping</li>
+                    <li>Menonton Drakor</li>
+                    <li>Main Sama Kucing</li>
+                </ul>
+                <h4>Ordered List:</h4>
+                <ol>
+                    <li>Belajar hal baru</li>
+                    <li>Belajar Pemrograman</li>
+                    <li>Jalan-jalan</li>
+                </ol>
+            </section>
+
+            <!-- Formulir -->
+            <section id="formulir">
+                <h3>Formulir Kontak</h3>
+                <form action="#" method="post">
+                    <label for="nama">Nama:</label>
+                    <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda">
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Masukkan email Anda">
+
+                    <label>Jenis Kelamin:</label>
+                    <input type="radio" id="pria" name="gender" value="Pria"> <label for="pria">Pria</label>
+                    <input type="radio" id="wanita" name="gender" value="Wanita"> <label for="wanita">Wanita</label>
+
+                    <label>Hobi:</label>
+                    <input type="checkbox" id="membaca" name="hobi" value="Membaca"> <label for="membaca">Membaca</label>
+                    <input type="checkbox" id="musik" name="hobi" value="Musik"> <label for="musik">Musik</label>
+                    <input type="checkbox" id="travelling" name="hobi" value="Travelling"> <label for="travelling">Travelling</label>
+
+                    <br>
+                    <input type="submit" value="Kirim">
+                </form>
+            </section>
+        </div>
+    </div>
+
+    <footer>&copy; 2025 Profil Pribadi Zila Cantik 💕</footer>
+</body>
+</html>
